@@ -2,7 +2,7 @@
 # API Documentation
 ## REST API
 ## Base URL
-https://api.restful-api.dev
+https://restful-api.dev/
 ## Endpoint
 /objects
 ## End points summary
@@ -237,8 +237,7 @@ data | object | No | Arbitrary key-value object data
 
 * Namespace: http://tempuri.org/
 
-## Endpoint:http://www.dneonline.com/calculator.asmx?WSDL/
-
+## Endpoint:[http://www.dneonline.com/calculator.asmx?WSDL](http://www.dneonline.com/calculator.asmx?WSDL)
 * Open Katalon Studio 
 * Select and click on Import WSDL from File/Url option at the right side top.
 * Import WSDl message display on the screen, enter the base.
