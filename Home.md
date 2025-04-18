@@ -1,6 +1,6 @@
-***
-**# API Documentation**
-***
+
+# API Documentation
+## REST API
 ## Base URL
 https://api.restful-api.dev
 ## Endpoint
@@ -229,8 +229,24 @@ name | string | Yes | Object name
 data | object | No | Arbitrary key-value object data
 
 
+***
 
+## SOAP API
+## Overview of the Calculator SOAP API
+* Service Name: Calculator
 
+* Namespace: http://tempuri.org/
+
+## Endpoint:http://www.dneonline.com/calculator.asmx?WSDL/
+
+* Open Katalon Studio 
+* Select and click on Import WSDL from File/Url option at the right side top.
+* Import WSDl message display on the screen, enter the base.
+* Select and click on Object Repository.
+* ADD,SUB,DIVIDE,MULTIPLY,SUBTRACT available in the Object repository option.
+* Click on ADD option, auto filled screen display ,select SOAP option at the right side of the test bar
+* Click on Load Service Function and Load New Content
+* Click Run.
 
 
 
